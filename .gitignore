@@ -1,0 +1,11 @@
+__pycache__
+cache
+*.png
+runs
+data
+runs_*
+.DS_Store
+.DS_Store
+
+tmp
+*.log
